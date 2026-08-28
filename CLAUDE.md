@@ -100,8 +100,14 @@ Oficina se chama **LE MANS – Tecnologia em Reparos Automotivos**.
 
 ## Deploy
 
-Site estático — `index.html` na raiz. Netlify (arrastar a pasta ou conectar o
-repositório). HTTPS obrigatório (Supabase Auth + navigator.share exigem).
+Site estático — `index.html` na raiz. **GitHub Pages** ligado:
+- Repo: `github.com/lucasgranero-sudo/lemans` (público), Pages = branch `main` / root.
+- URL: **https://lucasgranero-sudo.github.io/lemans/**
+- Funciona em subpath porque tudo é relativo/hash-routing e a única dependência
+  externa (supabase-js CDN) é URL absoluta. HTTPS ok (Pages já dá).
+- Fluxo de atualização: commitar em `main` e `git push` — Pages rebuilda sozinho (~1 min).
+- Git local: branch `master`, empurra pra `main` (`git push origin master:main`).
+  Push/publish é bloqueado pelo classificador do agente — o usuário roda o push.
 
 ## Ambiente Supabase (já provisionado)
 
